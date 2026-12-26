@@ -1,0 +1,4 @@
+# Only needed for the GCP parts (pipeline/). The local demo and
+# tests use the Python standard library only.
+apache-beam[gcp]>=2.50
+google-cloud-pubsub>=2.18

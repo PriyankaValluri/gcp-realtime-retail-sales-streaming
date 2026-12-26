@@ -1,0 +1,22 @@
+# Copy this file to config.yaml and fill in your own values.
+# Never commit real credentials. Authentication uses Application
+# Default Credentials: gcloud auth application-default login
+
+gcp:
+  project_id: YOUR_PROJECT
+  region: us-central1
+
+pubsub:
+  input_topic: retail-sales-events
+  dlq_topic: retail-sales-dlq
+
+bigquery:
+  dataset: retail_streaming
+  fact_table: fact_sales_events
+  dlq_table: dlq_sales_events
+  minute_mart_table: minute_sales_mart
+
+dataflow:
+  temp_location: gs://YOUR_BUCKET/temp
+  window_seconds: 60
+  allowed_lateness_seconds: 120
